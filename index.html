@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Rafz Links</title>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Orbitron:wght@600&display=swap" rel="stylesheet">
+
+  <!-- Icon -->
+  <script src="https://kit.fontawesome.com/4c8b3c8b6f.js" crossorigin="anonymous"></script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      background: url('https://files.catbox.moe/e9aymf.jpg') no-repeat center/cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .container {
+      text-align: center;
+      backdrop-filter: blur(12px);
+      background: rgba(0,0,0,0.5);
+      padding: 30px;
+      border-radius: 20px;
+      width: 330px;
+      animation: fadeIn 1s ease;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    .title {
+      font-family: 'Orbitron', sans-serif;
+      color: #00f7ff;
+      margin-bottom: 15px;
+      text-shadow: 0 0 10px #00f7ff;
+    }
+
+    .profile {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+      border: 3px solid #00f7ff;
+      box-shadow: 0 0 15px #00f7ff;
+    }
+
+    .link {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 10px;
+      text-decoration: none;
+      color: white;
+      background: rgba(255,255,255,0.1);
+      padding: 10px;
+      margin: 12px 0;
+      border-radius: 12px;
+      transition: 0.3s;
+      font-weight: 600;
+    }
+
+    .link img {
+      width: 35px;
+      height: 35px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #00f7ff;
+    }
+
+    .link i {
+      margin-left: auto;
+      color: #00f7ff;
+    }
+
+    .link:hover {
+      background: rgba(0,255,255,0.2);
+      transform: scale(1.05);
+      box-shadow: 0 0 10px #00f7ff;
+    }
+
+    .link:active {
+      transform: scale(0.92);
+    }
+
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <h2 class="title">RAFZ STORE</h2>
+
+  <!-- Profile Tengah -->
+  <img src="https://files.catbox.moe/e9aymf.jpg" class="profile">
+
+  <!-- Links -->
+
+  <a href="https://wa.me/+628211058963" class="link">
+    <img src="https://files.catbox.moe/25n4d7.jpg">
+    No Own Utama
+    <i class="fas fa-phone"></i>
+  </a>
+
+  <a href="https://chat.whatsapp.com/H9Sf8kjX5zq3G0MPEUu85G?mode=gi_t" class="link">
+    <img src="https://files.catbox.moe/e9aymf.jpg">
+    GB Rafz Utama
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <a href="https://chat.whatsapp.com/LKwqbWo59UkJy7na2eyKiI?mode=gi_t" class="link">
+    <img src="https://files.catbox.moe/25n4d7.jpg">
+    GB Partner Raf, Al x Fahir
+    <i class="fas fa-users"></i>
+  </a>
+
+  <a href="https://chat.whatsapp.com/HfXMGr61heC5F6EnEIdcIP?mode=gi_t" class="link">
+    <img src="https://files.catbox.moe/cnqu4b.jpg">
+    Partner Raf 2, Meyy x Bila
+    <i class="fas fa-user-friends"></i>
+  </a>
+
+</div>
+
+</body>
+</html>
